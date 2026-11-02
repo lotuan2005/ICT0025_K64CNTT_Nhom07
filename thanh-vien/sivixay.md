@@ -1,0 +1,4 @@
+- Họ và tên: Vong Xay Si Vi Xay
+- GitHub username:vongxaysivixay-cloud
+- Vai trò: Thành viên
+- Nhiệm vụ: Tham gia xây dựng dự án, thực hành GitHub và phối hợp với các thành viên trong nhóm.
