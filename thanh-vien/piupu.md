@@ -1,0 +1,4 @@
+- Họ và tên: Pi Pu Xông Xay Ko
+- GitHub username: pipu2005
+- Vai trò: Thành viên
+- Nhiệm vụ: Tham gia xây dựng dự án, thực hành GitHub và phối hợp với các thành viên trong nhóm.
