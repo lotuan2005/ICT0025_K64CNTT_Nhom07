@@ -1,18 +1,18 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Quản lý công việc</title>
 </head>
-<body> 
+<body>
+
 <?php
-// Khai bao bien
 $trangThai = 1;
 $soLuong = 5;
 
-// Hien thi nhan trang thai
-echo "<h3>Trang thai:</h3>";
+// Hiển thị trạng thái
+echo "<h3>Trạng thái:</h3>";
 
 if ($trangThai == 1) {
     echo "Mới tạo";
@@ -22,12 +22,13 @@ if ($trangThai == 1) {
     echo "Không xác định";
 }
 
-// Hien thi danh sach cong viec
-echo "<h3>Danh sach cong viec:</h3>";
+// Hiển thị danh sách công việc
+echo "<h3>Danh sách công việc:</h3>";
 
 for ($i = 1; $i <= $soLuong; $i++) {
     echo "Công việc " . $i . "<br>";
 }
 ?>
+
 </body>
 </html>
