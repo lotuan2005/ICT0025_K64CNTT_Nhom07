@@ -1,3 +1,8 @@
+# PROGRESS.md
+# BÁO CÁO TIẾN ĐỘ VÀ KẾT QUẢ THỰC HIỆN BÀI TẬP NHÓM
+
+**Nhóm:** 07  
+
 ## I. PHÂN CÔNG CÔNG VIỆC VÀ ĐÓNG GÓP
 
 - **Lò Minh Tuân (Nhóm trưởng):** Phụ trách if/else, for; điều phối nhóm, tổng hợp báo cáo và quản lý GitHub.
@@ -6,6 +11,7 @@
 - **Vong Xay Si Vi Xay:** Phối hợp kiểm thử, giải thích break và điều kiện dừng của vòng lặp.
 
 **Chia nhóm:** Cặp 1 gồm Lò Minh Tuân và Lò Văn Hảo; cặp 2 gồm Pi Pu Xông Xay Ko và Vong Xay Si Vi Xay. Các thành viên cùng trao đổi, kiểm tra và hoàn thiện bài tập.
+
 ## II. KẾT QUẢ THẢO LUẬN CỦA NHÓM
 
 ### 1. Thảo luận nhiệm vụ 1
@@ -52,8 +58,99 @@ Nhóm xác định giá trị khởi tạo là `$i = 1`, điều kiện tiếp t
 
 Hai cách sử dụng for và while cho kết quả tương đương nếu được viết đúng điều kiện và bước tăng.
 
-### 4. Thảo luận nhiệm vụ 4
+### 4. Thực hiện nhiệm vụ 4 – Tích hợp và kiểm thử
 
-Nhóm thống nhất lựa chọn một phương pháp xử lý trạng thái và một phương pháp tạo danh sách công việc để tích hợp vào project V0. Sau khi tích hợp, nhóm sẽ kiểm thử với trạng thái 1, 2, 9 và số lượng 0, 1, 5.
+#### 4.1. Nội dung tích hợp
 
-Kết quả tích hợp và kiểm thử cụ thể sẽ được cập nhật sau khi nhóm hoàn thành nhiệm vụ 4.
+Nhóm lựa chọn hai cách thực hiện đã xây dựng ở nhiệm vụ 2 và nhiệm vụ 3:
+
+- Sử dụng cấu trúc `if/elseif/else` để hiển thị nhãn trạng thái.
+- Sử dụng vòng lặp `for` để hiển thị danh sách công việc.
+
+Hai đoạn code được kết hợp vào cùng một file PHP có tên `tichhop.php`. Chương trình sử dụng hai biến `$trangThai` và `$soLuong`, không yêu cầu kết nối cơ sở dữ liệu hoặc lưu trữ dữ liệu lâu dài.
+
+#### 4.2. Mã nguồn chương trình tích hợp
+
+```php
+<?php
+$trangThai = 1;
+$soLuong = 5;
+
+// Hien thi nhan trang thai
+echo "<h3>Trang thai:</h3>";
+
+if ($trangThai == 1) {
+    echo "Mới tạo";
+} elseif ($trangThai == 2) {
+    echo "Đang xử lý";
+} else {
+    echo "Không xác định";
+}
+
+// Hien thi danh sach cong viec
+echo "<h3>Danh sach cong viec:</h3>";
+
+for ($i = 1; $i <= $soLuong; $i++) {
+    echo "Công việc " . $i . "<br>";
+}
+?>
+```
+
+#### 4.3. Kết quả mong đợi
+
+Với `$trangThai = 1` và `$soLuong = 5`, chương trình hiển thị:
+
+```text
+Trang thai:
+Mới tạo
+
+Danh sach cong viec:
+Công việc 1
+Công việc 2
+Công việc 3
+Công việc 4
+Công việc 5
+```
+
+#### 4.4. Kiểm thử chương trình
+
+**Kiểm thử chức năng hiển thị trạng thái:**
+
+| Giá trị đầu vào | Kết quả mong đợi |
+|---|---|
+| `$trangThai = 1` | Mới tạo |
+| `$trangThai = 2` | Đang xử lý |
+| `$trangThai = 9` | Không xác định |
+
+**Kiểm thử chức năng hiển thị danh sách công việc:**
+
+| Giá trị đầu vào | Kết quả mong đợi |
+|---|---|
+| `$soLuong = 0` | Không hiển thị công việc nào |
+| `$soLuong = 1` | Công việc 1 |
+| `$soLuong = 5` | Công việc 1 đến Công việc 5 |
+
+Sau khi chạy chương trình, nhóm đối chiếu kết quả thực tế với kết quả mong đợi và ghi nhận trường hợp đạt hoặc chưa đạt.
+
+#### 4.5. Kiểm tra điều kiện dừng
+
+Vòng lặp `for` bắt đầu với `$i = 1`, tiếp tục thực hiện khi `$i <= $soLuong` và tăng `$i` thêm 1 sau mỗi lần lặp.
+
+Khi `$i` lớn hơn `$soLuong`, điều kiện không còn đúng và vòng lặp kết thúc. Với `$soLuong = 0`, điều kiện ban đầu không thỏa mãn nên vòng lặp không thực hiện lần nào.
+
+#### 4.6. Cập nhật GitHub
+
+Sau khi hoàn thành các phần việc, các thành viên thực hiện commit và push mã nguồn lên repository chung. Nhóm trưởng thực hiện Fetch/Pull để cập nhật những thay đổi mới nhất, sau đó kiểm tra lại các file và nội dung báo cáo.
+
+## III. KHÓ KHĂN VÀ HƯỚNG KHẮC PHỤC
+
+- Cần thống nhất cách viết code để các chức năng có thể tích hợp và hoạt động cùng nhau.
+- Cần kiểm tra điều kiện của vòng lặp để tránh lặp vô hạn hoặc thiếu phần tử.
+- Khi làm việc nhóm trên GitHub, các thành viên cần cập nhật phiên bản mới nhất trước khi chỉnh sửa để hạn chế xung đột mã nguồn.
+- Nhóm sử dụng các giá trị đầu vào khác nhau để kiểm tra hoạt động của chương trình và phát hiện lỗi.
+
+## IV. KẾT LUẬN
+
+Qua bài tập, các thành viên đã ôn tập và vận dụng được các cấu trúc điều kiện if/else, switch và vòng lặp for, while trong PHP. Nhóm hiểu được cách lựa chọn cấu trúc phù hợp, cách kiểm soát điều kiện dừng và phối hợp làm việc thông qua GitHub.
+
+Chương trình tích hợp kết hợp chức năng hiển thị nhãn trạng thái và danh sách công việc trong cùng một file PHP, giúp vận dụng kiến thức đã học vào một chương trình hoàn chỉnh.
