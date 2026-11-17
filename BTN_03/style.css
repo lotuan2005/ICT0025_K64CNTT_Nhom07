@@ -1,0 +1,423 @@
+
+/* ==============================
+   CAU HINH CHUNG
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #102c3b, #164e63, #087e83);
+    color: #ffffff;
+}
+
+/* ==============================
+   LOGO VA TEN HE THONG
+============================== */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.brand-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: #20c9b0;
+    color: #103746;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+/* ==============================
+   TRANG CHU
+============================== */
+
+.home-container {
+    width: 90%;
+    max-width: 1150px;
+    min-height: 90vh;
+    margin: auto;
+    padding: 35px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.home-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 55px 0;
+}
+
+.home-text {
+    flex: 1;
+}
+
+.sub-title {
+    color: #20c9b0;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.home-text h1 {
+    font-size: 43px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.home-text h1 span {
+    color: #20c9b0;
+}
+
+.description {
+    max-width: 480px;
+    color: #d0e4e8;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.home-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+/* ==============================
+   NUT BAM
+============================== */
+
+.btn-primary,
+.btn-secondary {
+    min-height: 46px;
+    padding: 0 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    border: none;
+    background: #20c9b0;
+    color: #103746;
+}
+
+.btn-primary:hover {
+    background: #5be0cb;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    border: 1px solid #20c9b0;
+    color: #ffffff;
+    background: transparent;
+}
+
+.btn-secondary:hover {
+    background: rgba(32, 201, 176, 0.15);
+}
+
+/* ==============================
+   MINH HOA KHO HANG
+============================== */
+
+.home-illustration {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.warehouse-card {
+    width: 340px;
+    min-height: 290px;
+    padding: 25px;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 18px;
+    background: rgba(255,255,255,0.1);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    backdrop-filter: blur(10px);
+}
+
+.warehouse-header,
+.warehouse-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.warehouse-header {
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.warehouse-box {
+    width: 75px;
+    height: 75px;
+    margin: 35px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: #20c9b0;
+    font-size: 30px;
+}
+
+.box-one {
+    display: inline-flex;
+    margin-left: 12px;
+}
+
+.box-two {
+    display: inline-flex;
+    margin-left: 12px;
+}
+
+.box-three {
+    display: inline-flex;
+    margin-left: 12px;
+}
+
+.warehouse-footer {
+    padding-top: 18px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    color: #20c9b0;
+    font-size: 10px;
+}
+
+/* ==============================
+   KHUNG DANG NHAP / DANG KY
+============================== */
+
+.auth-container {
+    min-height: 100vh;
+    padding: 30px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 430px;
+    padding: 35px;
+    border-radius: 16px;
+    background: #ffffff;
+    color: #193b4b;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.25);
+    text-align: center;
+}
+
+.auth-card .brand-icon {
+    margin: 0 auto 15px;
+}
+
+.auth-card .sub-title {
+    margin-bottom: 10px;
+}
+
+.auth-card h2 {
+    margin-bottom: 10px;
+    font-size: 27px;
+    color: #153b4c;
+}
+
+.auth-description {
+    margin-bottom: 22px;
+    color: #71828a;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* ==============================
+   CAC O NHAP LIEU
+============================== */
+
+.auth-card form {
+    text-align: left;
+}
+
+.auth-card form > label {
+    display: block;
+    margin: 15px 0 7px;
+    color: #244858;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.auth-card input:not([type="radio"]) {
+    width: 100%;
+    height: 44px;
+    padding: 0 12px;
+    border: 1px solid #d6e1e5;
+    border-radius: 7px;
+    outline: none;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.auth-card input:focus {
+    border-color: #159e91;
+    box-shadow: 0 0 0 3px rgba(21,158,145,0.12);
+}
+
+/* ==============================
+   GIOI TINH
+============================== */
+
+.gender-group {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 12px 0;
+}
+
+.gender-group label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #405b67;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.gender-group input {
+    accent-color: #159e91;
+}
+
+/* ==============================
+   NUT DANG NHAP / DANG KY
+============================== */
+
+.auth-button {
+    width: 100%;
+    margin-top: 24px;
+    font-size: 14px;
+}
+
+/* ==============================
+   THONG BAO
+============================== */
+
+.error-message {
+    padding: 11px;
+    margin-bottom: 15px;
+    border-radius: 7px;
+    background: #fff0f0;
+    color: #c0392b;
+    font-size: 13px;
+}
+
+.success {
+    color: #16834b;
+}
+
+/* ==============================
+   LIEN KET
+============================== */
+
+.auth-switch {
+    margin-top: 22px;
+    color: #71828a;
+    font-size: 13px;
+}
+
+.auth-switch a,
+.back-home {
+    color: #159e91;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.auth-switch a:hover,
+.back-home:hover {
+    text-decoration: underline;
+}
+
+.back-home {
+    display: inline-block;
+    margin-top: 17px;
+    font-size: 13px;
+}
+
+/* ==============================
+   CHAN TRANG
+============================== */
+
+.home-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    color: #c0d9dd;
+    font-size: 11px;
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media (max-width: 768px) {
+
+    .home-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 35px;
+    }
+
+    .home-text h1 {
+        font-size: 34px;
+    }
+
+    .home-illustration {
+        width: 100%;
+    }
+
+    .warehouse-card {
+        max-width: 100%;
+    }
+
+    .home-footer {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .auth-card {
+        padding: 25px 20px;
+    }
+
+    .home-buttons {
+        flex-direction: column;
+    }
+
+    .home-text h1 {
+        font-size: 30px;
+    }
+}
